@@ -282,8 +282,8 @@ The diagram illustrates the logic flow of an `async/await` function, highlightin
 
 ```mermaid
 flowchart TD
-    Start((User Action)) --> SetLoading[Set Loading State(Spinner On, Button Disabled)]
-    SetLoading --> Fetch[Await Fetch Data\n(Pause Execution)]
+    Start((User Action)) --> SetLoading[Set Loading State - Spinner On, Button Disabled ]
+    SetLoading --> Fetch[Await Fetch Data - Pause Execution]
     Fetch --> Check{Request Success?}
     
     Check -- Yes (200 OK) --> Process[Process JSON Data]
@@ -291,7 +291,7 @@ flowchart TD
     
     Check -- No (Error) --> HandleError[Show Error Message]
     
-    UpdateUI --> Cleanup[Reset Loading State(Spinner Off, Button Enabled)]
+    UpdateUI --> Cleanup[Reset Loading State - Spinner Off, Button Enabled]
     HandleError --> Cleanup
     
     Cleanup --> End(((End)))
