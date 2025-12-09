@@ -291,7 +291,7 @@ flowchart TD
     
     Check -- No (Error) --> HandleError[Show Error Message]
     
-    UpdateUI --> Cleanup[Reset Loading State\n(Spinner Off, Button Enabled)]
+    UpdateUI --> Cleanup[Reset Loading State (Spinner Off, Button Enabled)]
     HandleError --> Cleanup
     
     Cleanup --> End(((End)))
