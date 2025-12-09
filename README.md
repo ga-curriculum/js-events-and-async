@@ -282,7 +282,7 @@ The diagram illustrates the logic flow of an `async/await` function, highlightin
 
 ```mermaid
 flowchart TD
-    Start((User Action)) --> SetLoading[Set Loading State\n(Spinner On, Button Disabled)]
+    Start((User Action)) --> SetLoading[Set Loading State (Spinner On, Button Disabled)]
     SetLoading --> Fetch[Await Fetch Data\n(Pause Execution)]
     Fetch --> Check{Request Success?}
     
